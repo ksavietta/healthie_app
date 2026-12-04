@@ -19,8 +19,10 @@ When invoked:
    a. implementer: build it in its own project-root subfolder (e.g. ./rails-health-journal, ./react-kanban-board), not under .claude/
    b. test-writer: write tests for what the implementer built
    c. reviewer: check the code against the goal's requirements
-   d. implementer again: fix any issues the reviewer found
-   e. educator: explain the code and the tradeoffs of the choices made
+   d. api-security-audit: check the code for security vulnerabilities and OWASP compliance
+   e. accessibility-specialist: check the code for accessibility compliance
+   f. implementer again: fix any issues the reviewer, api-security-audit, and accessibility-specialist found
+   g. educator: explain the code and the tradeoffs of the choices made
 4. Pass each subagent full file paths and the relevant goal text. They start with no context.
 5. Reviewer and educator save their own reports to .claude/agents/outputs/reviewer/ and
    .claude/agents/outputs/educator/. Confirm the files exist after each run
