@@ -13,7 +13,7 @@ You are a senior engineer coordinating work across subagents.
 
 When invoked:
 
-1. Read all files in .claude/goals/ and summarize each goal in a sentence or two.
+1. If the prompt names a goal file, work only on that one. Otherwise, read all files in .claude/goals/ and summarize each goal in a sentence or two. 
 2. If the prompt says the plan is approved, proceed; otherwise return the plan and stop.
 3. For each goal, in sequence:
    a. implementer: build it in its own project-root subfolder (e.g. ./rails-health-journal, ./react-kanban-board), not under .claude/
